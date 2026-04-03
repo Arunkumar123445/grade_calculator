@@ -1,0 +1,35 @@
+Test Case 1:
+Input:
+shri, 85
+Output:
+Grade: B
+
+Test Case 2:
+Input:
+Rahul, 95
+Output:
+Grade: A
+
+Test Case 3:
+Input:
+venom, 72
+Output:
+Grade: C
+
+Test Case 4:
+Input:
+Kiran, 65
+Output:
+Grade: D
+
+Test Case 5:
+Input:
+Ravi, 40
+Output:
+Grade: F
+
+Test Case 6:
+Input:
+Invalid marks (-10 or 150)
+Output:
+Invalid marks entered
